@@ -86,9 +86,10 @@ Foi assim que criei meu próprio sistema para estudar japonês, uma CLI para lid
 </details>
 
 <details>
-<summary><strong>IA aplicada</strong> · aproveitar a sugestão sem abrir mão da verificação</summary>
+<summary><strong>IA aplicada</strong> · construir modelos e saber quando usar os que já existem</summary>
 
-- **Python, LLMs e agentes:** protótipos para apoiar análise, classificação e automação com critérios claros de entrada e saída.
+- **Modelos do zero e chatbots:** no MBA de Chatbot e Inteligência Artificial, o foco foi construir modelos do zero e aplicar IA a bots conversacionais, não apenas escrever prompts para modelos prontos.
+- **Python, LLMs e agentes:** em projetos com modelos existentes, construo protótipos de análise, classificação e automação com critérios claros de entrada e saída.
 - **Como avalio:** separo o que pode ser sugerido pela IA do que precisa ser checado por regras, dados ou alguém responsável pela decisão.
 
 </details>
@@ -102,14 +103,17 @@ Foi assim que criei meu próprio sistema para estudar japonês, uma CLI para lid
 
 ## Formação e contato
 
-**Análise e Desenvolvimento de Sistemas** · Universidade Cruzeiro do Sul  
-**MBA em Chatbot e Inteligência Artificial** · Universidade Impacta
+**Tecnólogo em Análise e Desenvolvimento de Sistemas** · Universidade Cruzeiro do Sul  
+Minha base para entender requisitos, organizar o código e transformar uma necessidade em um sistema que possa evoluir.
 
-[Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
+**MBA em Chatbot e Inteligência Artificial (BOT Developer & Artificial Intelligence)** · Impacta  
+A formação foi voltada a criar modelos do zero e aplicar IA a chatbots. Usar e avaliar modelos existentes é uma habilidade complementar, não o foco do MBA.
+
+[Ver formação e cursos por área](docs/formacao.md) · [Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
 
 <details>
 <summary><strong>English summary</strong></summary>
 
-I'm a senior software developer focused on backend architecture and practical automation. I turn recurring problems into tools: a Japanese study system for my own practice, a CLI for repetitive code tasks, and workflows for document generation, data migrations and background jobs. My main tools are C#/.NET, Go and TypeScript.
+I'm a senior software developer focused on backend architecture and practical automation. I turn recurring problems into tools: a Japanese study system for my own practice, a CLI for repetitive code tasks, and workflows for document generation, data migrations and background jobs. My main tools are C#/.NET, Go and TypeScript. My degree is in Systems Analysis and Development, and my MBA in Chatbots and AI focused on building models from scratch, rather than only prompting existing models.
 
 </details>
