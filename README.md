@@ -1,92 +1,115 @@
-![iSherlott Dev Lab: backend, dados e IA aplicada](assets/dev-lab.svg)
+![iSherlott, laboratório de soluções: da rotina ao código](assets/dev-lab.svg)
 
 # Sherlott Silva
 
 **Desenvolvedor sênior · Backend, arquitetura e automação**
 
-Gosto de pegar processos que crescem no improviso e transformá-los em sistemas que a equipe consegue operar e evoluir. Trabalho principalmente com **C#/.NET, Go e TypeScript**: da API que recebe a requisição à fila, ao banco e ao deploy.
+Quando um problema começa a se repetir, eu presto atenção: o que está tomando tempo, gerando erro ou obrigando alguém a conferir as mesmas coisas toda vez? Gosto de transformar esse incômodo numa ferramenta que eu ou a equipe possamos usar de verdade.
 
-Fora do trabalho, uso as mesmas ferramentas para resolver outros problemas: acompanhar animes, praticar japonês e gerar mundos em 2D.
+Foi assim que criei meu próprio sistema para estudar japonês, uma CLI para lidar com código no trabalho e ferramentas para tirar etapas manuais da rotina.
 
-[Projetos](#projetos) · [Habilidades](#habilidades) · [Formação](#formação) · [Radar GitHub](#radar-github) · [LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
+<p align="center">
+  <a href="#japonês-no-meu-ritmo"><img src="assets/case-study.svg" width="238" alt="01: Japonês no meu ritmo"></a>
+  <a href="#uma-cli-para-não-começar-do-zero"><img src="assets/case-cli.svg" width="238" alt="02: Uma CLI para não começar do zero"></a>
+  <a href="#menos-etapas-manuais"><img src="assets/case-work.svg" width="238" alt="03: Menos etapas manuais na rotina"></a>
+</p>
 
-## Projetos
+[Como eu trabalho](#como-eu-trabalho) · [Habilidades](#habilidades-em-ação) · [Outros projetos](#outros-projetos) · [Formação e contato](#formação-e-contato)
 
-**🎬 [AnimeHub](https://github.com/iSherlott/AnimeHub)** · Um lugar para descobrir animes, acompanhar o calendário e organizar o que estou assistindo. É onde junto experiência de produto, catálogo e descoberta de conteúdo.  
-[Ver o código](https://github.com/iSherlott/AnimeHub) · [Mudanças recentes](https://github.com/iSherlott/AnimeHub/commits/master/)
+## Do problema à solução
 
-**⚙️ [bullMQ para Go](https://github.com/iSherlott/bullMQ)** · Biblioteca para publicar e consumir jobs no Redis. Um exemplo do meu trabalho com filas, concorrência e tratamento de falhas.  
-[Ver os exemplos](https://github.com/iSherlott/bullMQ#readme) · [Versões](https://github.com/iSherlott/bullMQ/tags)
+### Japonês no meu ritmo
 
-**🇯🇵 Japonês na prática** · Três ferramentas para três momentos de estudo: partículas no [Sakura-Quiz](https://github.com/iSherlott/Sakura-Quiz), exercícios e simulados no [N5-Quiz](https://github.com/iSherlott/N5-Quiz) e prática de kana no [nipontraining](https://github.com/iSherlott/nipontraining).  
+**O problema:** estudar para o JLPT N5 pede repetição, mas kana, partículas e simulados são treinos diferentes. Eu queria poder praticar o ponto em que estava errando, sem montar a sessão toda vez.
+
+**O que construí:** fiz ferramentas para essas três rotinas: prática de kana no [nipontraining](https://github.com/iSherlott/nipontraining), exercícios de partículas com furigana e feedback no [Sakura-Quiz](https://github.com/iSherlott/Sakura-Quiz) e simulados no [N5-Quiz](https://github.com/iSherlott/N5-Quiz).
+
+**A decisão de produto:** não forçar a mesma experiência para tudo. Um treino rápido deve ajudar a entender o erro; o simulado precisa dar espaço para responder antes de revisar.
+
 [Praticar partículas](https://isherlott.github.io/Sakura-Quiz/) · [Abrir os simulados](https://isherlott.github.io/N5-Quiz/)
 
-<details>
-<summary><strong>🕹️ Missões secundárias: mundos 2D e protótipos</strong></summary>
+### Uma CLI para não começar do zero
 
-- **[Randomia](https://github.com/iSherlott/Randomia):** sandbox procedural em C# e MonoGame, com mundo dividido em chunks.
-- **[LevelG](https://github.com/iSherlott/LevelG):** laboratório de renderização procedural em C# com Windows Forms.
-- **[xplosionX](https://github.com/iSherlott/xplosionX):** experimento de console com mapas em tiles e regras de movimentação.
-- **[Git Trainer](https://github.com/iSherlott/git-trainer):** exercício de portfólio em um único arquivo HTML para praticar Git.
+**O problema:** no trabalho, construir e organizar código envolve tarefas recorrentes. Começar copiando pastas, arquivos e convenções de outro projeto é rápido uma vez; repetir isso em toda demanda é convite para divergências.
 
-</details>
+**O que construí:** criei uma CLI para ajudar a gerenciar código no dia a dia. Meu [exemplo público de CLI](https://github.com/iSherlott/CLI-No-C_Sharp) mostra uma aplicação concreta dessa ideia: um comando em TypeScript gera o esqueleto de um projeto C# com camadas de API, domínio e infraestrutura.
 
-## Habilidades
+**A decisão técnica:** colocar as convenções em templates, separados dos comandos. Assim, a estrutura não depende de lembrar cada passo e ainda pode ser adaptada quando o padrão muda.
+
+[Ver a CLI pública](https://github.com/iSherlott/CLI-No-C_Sharp) · [Explorar um exemplo de arquitetura .NET](https://github.com/iSherlott/Architecture)
+
+### Menos etapas manuais
+
+**O problema:** copiar dados entre sistemas, preparar relatórios e acompanhar tarefas longas consome atenção. Quando algo falha no meio, o pior cenário é não saber o que já deu certo.
+
+**O que construo para essa rotina:**
+
+- **Geração de documentos:** ferramentas que usam dados estruturados e modelos para montar planilhas e relatórios sem repetir o preenchimento manual.
+- **Migrações e integrações:** processamento em lotes, mapeamento de campos e registro de falhas, com foco em facilitar a conferência e retomar de onde parou.
+- **Tarefas em segundo plano:** separar operações demoradas da resposta imediata de uma API. O [bullMQ para Go](https://github.com/iSherlott/bullMQ) é um exemplo público de publicação e consumo de jobs com Redis.
+
+[Ver a biblioteca e os exemplos](https://github.com/iSherlott/bullMQ#readme)
+
+## Como eu trabalho
+
+1. **Observar:** descubro onde a tarefa trava, o que a pessoa precisa conferir e o que acontece se algo der errado.
+2. **Prototipar:** escolho a menor solução que resolve a parte repetitiva. Pode ser um comando, uma tela, um job ou uma API.
+3. **Validar no uso:** verifico se o caminho ficou mais curto e se dá para entender, corrigir e retomar quando falha.
+
+## Habilidades em ação
 
 <details open>
-<summary><strong>01 · Backend e arquitetura</strong></summary>
+<summary><strong>Backend e arquitetura</strong> · de uma regra de negócio a um serviço que pode evoluir</summary>
 
-- **C# / ASP.NET Core, Go / Gin e Node.js / TypeScript:** APIs REST, integrações e serviços que separam regras de negócio da infraestrutura.
-- **Modernização:** organizar código legado, definir fronteiras entre módulos, explicitar contratos e preparar mudanças graduais.
-- **EF Core e Dapper:** conversar com o banco usando a abordagem que faz sentido para o problema.
-- **Em código:** [Architecture](https://github.com/iSherlott/Architecture), um exemplo em ASP.NET Core com camadas e injeção de dependências.
-
-</details>
-
-<details>
-<summary><strong>02 · Mensageria, dados e automação</strong></summary>
-
-- **RabbitMQ e Redis:** filas, consumidores, concorrência e tratamento de falhas. Experiência com Bull/BullMQ, Hangfire e Quartz.
-- **SQL Server, PostgreSQL, MongoDB e SQLite:** consultas, modelagem, integrações e migrações. Em ETL, prefiro lotes que possam ser retomados e resultados que possam ser conferidos.
-- **Em código:** [bullMQ](https://github.com/iSherlott/bullMQ) para jobs em Go e Redis.
+- **C# / ASP.NET Core, Go / Gin, Node.js / TypeScript:** desenho APIs, integro serviços e separo contratos, regras de negócio e infraestrutura.
+- **Modernização de legado:** divido mudanças grandes em etapas, com pontos de validação para reduzir o risco de mexer em tudo de uma vez.
+- **Exemplo público:** [Architecture](https://github.com/iSherlott/Architecture), com camadas, injeção de dependências e persistência separada.
 
 </details>
 
 <details>
-<summary><strong>03 · Produto, front-end e infraestrutura</strong></summary>
+<summary><strong>Dados e mensageria</strong> · saber o que rodou, o que falhou e o que falta</summary>
 
-- **Angular, React e Next.js:** interfaces, painéis e integração com APIs, pensando na navegação tanto no celular quanto no desktop.
-- **Docker/Compose, Kubernetes, Nginx e Azure:** empacotamento, configuração e entrega de serviços. Gosto de documentar como testar uma alteração e voltar atrás se ela falhar.
-- **Em código:** [AnimeHub](https://github.com/iSherlott/AnimeHub) e [nipontraining](https://github.com/iSherlott/nipontraining).
+- **SQL Server, PostgreSQL, MongoDB e SQLite:** modelagem, consultas, persistência e migração. Uso **EF Core** ou **Dapper** conforme o controle de que a consulta precisa.
+- **RabbitMQ, Redis e Bull/BullMQ:** separar trabalho síncrono de jobs, organizar consumidores e pensar em concorrência e tratamento de falhas. Também uso **Hangfire** e **Quartz** em rotinas agendadas.
+- **Exemplo público:** [bullMQ para Go](https://github.com/iSherlott/bullMQ), com publicação e consumo de jobs no Redis.
 
 </details>
 
 <details>
-<summary><strong>04 · IA aplicada e experimentação</strong></summary>
+<summary><strong>Ferramentas, front-end e entrega</strong> · do primeiro comando à tela em uso</summary>
 
-- **Python, LLMs e agentes:** experimentos com orquestração, ferramentas e avaliação de respostas. Me interessa separar o que a IA sugere do que o sistema consegue verificar.
-- **Aplicações:** classificação, apoio à análise e automação de tarefas com entradas claras e saídas que possam ser avaliadas.
+- **TypeScript e templates:** transformo convenções do time em CLIs e estruturas reutilizáveis, como no [gerador de projetos C#](https://github.com/iSherlott/CLI-No-C_Sharp).
+- **Angular, React e Next.js:** trabalho com interfaces e painéis, integração de APIs e fluxos pensados para desktop e celular.
+- **Docker/Compose, Kubernetes, Nginx e Azure:** empacotamento, configuração e deploy, com atenção a como validar uma mudança e desfazê-la se necessário.
 
 </details>
-
-## Formação
-
-- **Análise e Desenvolvimento de Sistemas** · Universidade Cruzeiro do Sul
-- **MBA em Chatbot e Inteligência Artificial** · Universidade Impacta
-
-## Radar GitHub
-
-- **[O que mudou por último](https://github.com/iSherlott?tab=repositories&sort=updated)** · repositórios ordenados pela atividade mais recente.
-- **Explorar por linguagem:** [C#](https://github.com/iSherlott?tab=repositories&language=c%23) · [Go](https://github.com/iSherlott?tab=repositories&language=go) · [TypeScript](https://github.com/iSherlott?tab=repositories&language=typescript).
-- **[Contribuições públicas](https://github.com/iSherlott?tab=overview)** · histórico mantido pelo GitHub.
-
-Os exercícios e protótipos têm escopos diferentes dos projetos principais. Veja o status e as condições de uso no README ou na licença de cada repositório.
 
 <details>
-<summary><strong>🇬🇧 English summary</strong></summary>
+<summary><strong>IA aplicada</strong> · aproveitar a sugestão sem abrir mão da verificação</summary>
 
-I'm a senior software developer focused on backend architecture, system modernization and automation. I use C#/.NET, Go and TypeScript to build APIs, integrations, background jobs and data workflows. My public projects range from an anime tracking app and a Go job library to Japanese study tools and procedural 2D worlds.
+- **Python, LLMs e agentes:** protótipos para apoiar análise, classificação e automação com critérios claros de entrada e saída.
+- **Como avalio:** separo o que pode ser sugerido pela IA do que precisa ser checado por regras, dados ou alguém responsável pela decisão.
 
 </details>
 
-**Quer conversar sobre arquitetura, automação ou algum projeto?** [Me encontre no LinkedIn](https://www.linkedin.com/in/sherlott-silva/).
+## Outros projetos
+
+- **[AnimeHub](https://github.com/iSherlott/AnimeHub):** catálogo, calendário e acompanhamento de animes. Nasceu da vontade de reunir descoberta e acompanhamento no mesmo lugar.
+- **[Randomia](https://github.com/iSherlott/Randomia)** e **[LevelG](https://github.com/iSherlott/LevelG):** experimentos com mundos procedurais em 2D, usando C# com MonoGame e Windows Forms, respectivamente.
+
+[Repositórios atualizados recentemente](https://github.com/iSherlott?tab=repositories&sort=updated) · [Atividade pública](https://github.com/iSherlott?tab=overview)
+
+## Formação e contato
+
+**Análise e Desenvolvimento de Sistemas** · Universidade Cruzeiro do Sul  
+**MBA em Chatbot e Inteligência Artificial** · Universidade Impacta
+
+[Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
+
+<details>
+<summary><strong>English summary</strong></summary>
+
+I'm a senior software developer focused on backend architecture and practical automation. I turn recurring problems into tools: a Japanese study system for my own practice, a CLI for repetitive code tasks, and workflows for document generation, data migrations and background jobs. My main tools are C#/.NET, Go and TypeScript.
+
+</details>
