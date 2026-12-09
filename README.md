@@ -109,7 +109,13 @@ Minha base para entender requisitos, organizar o código e transformar uma neces
 **MBA em Chatbot e Inteligência Artificial (BOT Developer & Artificial Intelligence)** · Impacta  
 A formação foi voltada a criar modelos do zero e aplicar IA a chatbots. Usar e avaliar modelos existentes é uma habilidade complementar, não o foco do MBA.
 
-[Ver formação e cursos por área](docs/formacao.md) · [Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
+[![Formação em um olhar: ADS, MBA e cursos por habilidade](assets/formation-overview.svg)](docs/formacao.md)
+
+[Ver os 35 comprovantes em resumo](docs/formacao.md) · [Arquitetura e IA](docs/formacao.md#arquitetura-ia-e-dados) · [Web e mobile](docs/formacao.md#desenvolvimento-web-e-mobile) · [Testes e entrega](docs/formacao.md#testes-integração-e-entrega)
+
+**Da formação ao código:** [arquitetura .NET](https://github.com/iSherlott/Architecture) · [aplicação full stack](https://github.com/iSherlott/AnimeHub) · [prática de japonês](https://github.com/iSherlott/Sakura-Quiz)
+
+[Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
 
 <details>
 <summary><strong>English summary</strong></summary>
