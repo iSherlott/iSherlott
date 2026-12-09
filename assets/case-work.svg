@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="111" viewBox="0 0 244 111" role="img" aria-labelledby="t">
+<title id="t">Rotina de equipe: Soluções que dão retorno</title>
+<rect x="1" y="1" width="242" height="109" rx="17" fill="#203943" stroke="#9af2dd" stroke-opacity=".54"/>
+<path d="M18 89h208" stroke="#9af2dd" opacity=".23"/>
+<text x="17" y="25" fill="#9af2dd" font-family="Consolas,monospace" font-size="11" font-weight="700" letter-spacing="1.5">03 / AUTOMATIZAR</text>
+<text x="17" y="54" fill="#fff5ff" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700">Rotina de equipe</text>
+<text x="17" y="76" fill="#efdef5" font-family="Segoe UI,Arial,sans-serif" font-size="13">Soluções que dão retorno</text>
+<g transform="translate(180 32) scale(.8)" stroke="#9af2dd" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="19" width="10" height="10" rx="2"/><rect x="36" y="9" width="10" height="10" rx="2"/><rect x="36" y="32" width="10" height="10" rx="2"/><path d="M20 24h9V14h7m-7 10v13h7"/></g>
+<path d="M206 99h16l-4-3m4 3-4 3" stroke="#9af2dd" fill="none" stroke-linecap="round"/>
+</svg>
