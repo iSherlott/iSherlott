@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "locale": "pt-BR",
+  "name": "Sherlott Silva",
+  "headline": "Desenvolvedor sênior | Backend, arquitetura e automação",
+  "summary": "Transformo tarefas recorrentes em APIs, ferramentas de linha de comando e fluxos de automação. Trabalho com C#/.NET, Go e TypeScript. Minha formação em IA conversacional foi voltada à criação de modelos do zero; prototipagem com modelos existentes é uma prática complementar.",
+  "links": {
+    "profile": "https://github.com/iSherlott",
+    "linkedin": "https://www.linkedin.com/in/sherlott-silva/",
+    "education_catalog": "https://github.com/iSherlott/iSherlott/blob/main/docs/formacao.md"
+  },
+  "education": [
+    {
+      "qualification": "Tecnólogo em Análise e Desenvolvimento de Sistemas",
+      "institution": "Universidade Cruzeiro do Sul",
+      "focus": "Requisitos, estruturação de soluções e organização de código por responsabilidades.",
+      "evidence_level": "formacao_documentada",
+      "tags": [
+        "analise-de-sistemas",
+        "desenvolvimento-de-software"
+      ]
+    },
+    {
+      "qualification": "MBA em BOT Developer & Artificial Intelligence",
+      "institution": "Impacta",
+      "focus": "Formação em chatbots e inteligência artificial, voltada à criação de modelos do zero segundo o relato do titular.",
+      "evidence_level": "formacao_documentada",
+      "tags": [
+        "inteligencia-artificial",
+        "chatbots",
+        "modelagem"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "architecture",
+      "title": "Architecture",
+      "url": "https://github.com/iSherlott/Architecture",
+      "description": "Exemplo de aplicação C# organizada em camadas.",
+      "tags": [
+        "csharp",
+        "dotnet",
+        "arquitetura"
+      ]
+    },
+    {
+      "id": "cli",
+      "title": "CLI-No-C_Sharp",
+      "url": "https://github.com/iSherlott/CLI-No-C_Sharp",
+      "description": "Gerador em TypeScript de esqueleto de projeto C# por templates.",
+      "tags": [
+        "typescript",
+        "cli",
+        "automacao"
+      ]
+    },
+    {
+      "id": "bullmq",
+      "title": "bullMQ para Go",
+      "url": "https://github.com/iSherlott/bullMQ",
+      "description": "Biblioteca em Go para publicar e consumir jobs com Redis.",
+      "tags": [
+        "go",
+        "redis",
+        "mensageria"
+      ]
+    },
+    {
+      "id": "animehub",
+      "title": "AnimeHub",
+      "url": "https://github.com/iSherlott/AnimeHub",
+      "description": "Aplicação full stack para catálogo, calendário e acompanhamento de animes.",
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript"
+      ]
+    },
+    {
+      "id": "sakura",
+      "title": "Sakura-Quiz",
+      "url": "https://github.com/iSherlott/Sakura-Quiz",
+      "description": "Aplicação web com exercícios de partículas japonesas para estudo do JLPT N5; não comprova aprovação ou proficiência.",
+      "tags": [
+        "javascript",
+        "web",
+        "produto"
+      ]
+    },
+    {
+      "id": "rede-neural",
+      "title": "Rede-Neural-FeedForward",
+      "url": "https://github.com/iSherlott/Rede-Neural-FeedForward",
+      "description": "Implementação didática de perceptron multicamadas com retropropagação. Não é material oficial do MBA.",
+      "tags": [
+        "redes-neurais",
+        "aprendizado-de-maquina",
+        "javascript"
+      ],
+      "kind": "exercicio"
+    }
+  ],
+  "skills": [
+    {
+      "area": "Backend e arquitetura",
+      "tags": [
+        "csharp",
+        "dotnet",
+        "go",
+        "arquitetura"
+      ],
+      "evidence_level": "projeto_publico",
+      "project_ids": [
+        "architecture",
+        "cli",
+        "bullmq"
+      ]
+    },
+    {
+      "area": "Automação e mensageria",
+      "tags": [
+        "typescript",
+        "cli",
+        "redis",
+        "mensageria"
+      ],
+      "evidence_level": "projeto_publico",
+      "project_ids": [
+        "cli",
+        "bullmq"
+      ]
+    },
+    {
+      "area": "Aplicações web",
+      "tags": [
+        "nextjs",
+        "react",
+        "typescript",
+        "javascript"
+      ],
+      "evidence_level": "projeto_publico",
+      "project_ids": [
+        "animehub",
+        "sakura"
+      ]
+    },
+    {
+      "area": "IA e interfaces conversacionais",
+      "tags": [
+        "aprendizado-de-maquina",
+        "chatbots",
+        "python"
+      ],
+      "evidence_level": "estudo_documentado",
+      "project_ids": []
+    },
+    {
+      "area": "Modelagem de redes neurais",
+      "tags": [
+        "redes-neurais",
+        "javascript"
+      ],
+      "evidence_level": "exercicio_publico",
+      "project_ids": [
+        "rede-neural"
+      ]
+    },
+    {
+      "area": "Entrega e testes",
+      "tags": [
+        "dotnet",
+        "kubernetes",
+        "azure-devops",
+        "testes-de-api"
+      ],
+      "evidence_level": "estudo_documentado",
+      "project_ids": []
+    }
+  ],
+  "insights": [
+    {
+      "claim": "Transforma convenções recorrentes em ferramentas de linha de comando com templates reutilizáveis.",
+      "evidence_level": "projeto_publico",
+      "project_ids": [
+        "cli"
+      ]
+    },
+    {
+      "claim": "Usa filas para separar trabalho em segundo plano da resposta imediata da API.",
+      "evidence_level": "projeto_publico",
+      "project_ids": [
+        "bullmq"
+      ]
+    },
+    {
+      "claim": "Distingue estudar modelos do zero de usar LLMs existentes. O exemplo de rede neural é didático; não é evidência de treinamento em produção nem prova que foi feito no MBA.",
+      "evidence_level": "formacao_e_exercicio",
+      "project_ids": [
+        "rede-neural"
+      ]
+    }
+  ],
+  "method": [
+    {
+      "id": "observar",
+      "question": "Onde a tarefa trava ou se repete?",
+      "project_ids": [
+        "sakura"
+      ]
+    },
+    {
+      "id": "prototipar",
+      "question": "Qual é a menor ferramenta que já reduz esse atrito?",
+      "project_ids": [
+        "cli"
+      ]
+    },
+    {
+      "id": "validar",
+      "question": "Como a pessoa confere o resultado e investiga falhas?",
+      "project_ids": [
+        "bullmq"
+      ]
+    }
+  ],
+  "keywords": [
+    "analise-de-sistemas",
+    "aprendizado-de-maquina",
+    "arquitetura",
+    "automacao",
+    "azure-devops",
+    "chatbots",
+    "cli",
+    "csharp",
+    "desenvolvimento-de-software",
+    "dotnet",
+    "go",
+    "inteligencia-artificial",
+    "javascript",
+    "kubernetes",
+    "mensageria",
+    "modelagem",
+    "nextjs",
+    "produto",
+    "python",
+    "react",
+    "redes-neurais",
+    "redis",
+    "testes-de-api",
+    "typescript",
+    "web"
+  ]
+}
