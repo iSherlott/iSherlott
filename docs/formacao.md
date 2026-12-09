@@ -22,6 +22,10 @@ Seleção de cursos concluídos, agrupados por habilidade. São registros de est
 | Entrega de software | Deploying .NET Microservices with K8s, AKS and Azure DevOps (Udemy). |
 | Interfaces e mobile | Cursos de Angular e Flutter (Udemy, edições cursadas à época). |
 
+## Laboratórios complementares · Impacta
+
+**Chatbots e Assistentes Digitais**, **Big Data** e **DevOps & Cloud Computing**. São atividades complementares com registros próprios, não disciplinas que atribuo ao currículo do MBA.
+
 Este catálogo registra o que estudei, sem publicar diplomas, certificados ou códigos de validação.
 
 [Voltar ao perfil](../README.md#formação-e-contato)
