@@ -78,7 +78,7 @@ Fora do trabalho, uso as mesmas ferramentas para resolver outros problemas: acom
 
 - **[O que mudou por último](https://github.com/iSherlott?tab=repositories&sort=updated)** · repositórios ordenados pela atividade mais recente.
 - **Explorar por linguagem:** [C#](https://github.com/iSherlott?tab=repositories&language=c%23) · [Go](https://github.com/iSherlott?tab=repositories&language=go) · [TypeScript](https://github.com/iSherlott?tab=repositories&language=typescript).
-- **[Contribuições públicas](https://github.com/iSherlott?tab=overview#js-contribution-activity)** · histórico mantido pelo GitHub.
+- **[Contribuições públicas](https://github.com/iSherlott?tab=overview)** · histórico mantido pelo GitHub.
 
 Os exercícios e protótipos têm escopos diferentes dos projetos principais. Veja o status e as condições de uso no README ou na licença de cada repositório.
 
