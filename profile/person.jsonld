@@ -1,0 +1,70 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "inLanguage": "pt-BR",
+  "name": "Sherlott Silva · Perfil profissional",
+  "url": "https://github.com/iSherlott",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://github.com/iSherlott#person",
+    "name": "Sherlott Silva",
+    "alternateName": "iSherlott",
+    "url": "https://github.com/iSherlott",
+    "jobTitle": "Desenvolvedor sênior",
+    "description": "Transformo tarefas recorrentes em APIs, ferramentas de linha de comando e fluxos de automação. Trabalho com C#/.NET, Go e TypeScript. Minha formação em IA conversacional foi voltada à criação de modelos do zero; prototipagem com modelos existentes é uma prática complementar.",
+    "sameAs": [
+      "https://www.linkedin.com/in/sherlott-silva/"
+    ],
+    "alumniOf": [
+      {
+        "@type": "EducationalOrganization",
+        "name": "Universidade Cruzeiro do Sul"
+      },
+      {
+        "@type": "EducationalOrganization",
+        "name": "Impacta"
+      }
+    ],
+    "knowsAbout": [
+      "Desenvolvimento backend",
+      "Arquitetura de software",
+      "Automação",
+      "C#/.NET",
+      "Go",
+      "TypeScript",
+      "Chatbots e inteligência artificial"
+    ],
+    "subjectOf": [
+      {
+        "@type": "CreativeWork",
+        "name": "Architecture",
+        "url": "https://github.com/iSherlott/Architecture"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "CLI-No-C_Sharp",
+        "url": "https://github.com/iSherlott/CLI-No-C_Sharp"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "bullMQ para Go",
+        "url": "https://github.com/iSherlott/bullMQ"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "AnimeHub",
+        "url": "https://github.com/iSherlott/AnimeHub"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Sakura-Quiz",
+        "url": "https://github.com/iSherlott/Sakura-Quiz"
+      },
+      {
+        "@type": "CreativeWork",
+        "name": "Rede-Neural-FeedForward",
+        "url": "https://github.com/iSherlott/Rede-Neural-FeedForward"
+      }
+    ]
+  }
+}

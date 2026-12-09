@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="112" viewBox="0 0 860 112" role="img" aria-labelledby="title">
+<title id="title">Terminal do currículo: dados estruturados, tags e evidências</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191e32"/><stop offset="1" stop-color="#313348"/></linearGradient></defs>
+<rect x="1" y="1" width="858" height="110" rx="18" fill="url(#bg)" stroke="#87babf" stroke-opacity=".8"/>
+<path d="M21 81h818" stroke="#9af2dd" stroke-opacity=".20"/>
+<g font-family="Consolas,monospace"><text x="28" y="29" fill="#9af2dd" font-size="14" letter-spacing="2">DADOS ABERTOS DO PERFIL</text><text x="28" y="62" fill="#fcf2ff" font-size="32" font-weight="700">Terminal do currículo</text><text x="28" y="100" fill="#d8dbf6" font-size="16">habilidades / tags / evidências / sinais de experiência</text></g>
+<g fill="none" stroke="#ffd18a" stroke-width="3" stroke-linecap="round"><path d="m747 19-11 9 11 9m38-18 11 9-11 9m-15-21-10 24m19 12h25"/></g>
+</svg>

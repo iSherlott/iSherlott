@@ -8,15 +8,25 @@ Quando um problema começa a se repetir, eu presto atenção: o que está tomand
 
 Foi assim que criei meu próprio sistema para estudar japonês, uma CLI para lidar com código no trabalho e ferramentas para tirar etapas manuais da rotina.
 
+## Trilha do laboratório
+
+**Observar → Prototipar → Validar.** Escolha uma fase. Cada cartão abre uma missão curta, com um exemplo que dá para conferir.
+
+<p align="center">
+  <a href="#observar"><img src="assets/quest-observe.svg" width="228" alt="Fase 1: Observar"></a>
+  <a href="#prototipar"><img src="assets/quest-prototype.svg" width="228" alt="Fase 2: Prototipar"></a>
+  <a href="#validar"><img src="assets/quest-validate.svg" width="228" alt="Fase 3: Validar"></a>
+</p>
+
+[Como eu trabalho](#como-eu-trabalho) · [Habilidades](#habilidades-em-ação) · [Outros projetos](#outros-projetos) · [Formação e contato](#formação-e-contato) · [Currículo para IA](#currículo-para-ia)
+
+## Do problema à solução
+
 <p align="center">
   <a href="#japonês-no-meu-ritmo"><img src="assets/case-study.svg" width="238" alt="01: Japonês no meu ritmo"></a>
   <a href="#uma-cli-para-não-começar-do-zero"><img src="assets/case-cli.svg" width="238" alt="02: Uma CLI para não começar do zero"></a>
   <a href="#menos-etapas-manuais"><img src="assets/case-work.svg" width="238" alt="03: Menos etapas manuais na rotina"></a>
 </p>
-
-[Como eu trabalho](#como-eu-trabalho) · [Habilidades](#habilidades-em-ação) · [Outros projetos](#outros-projetos) · [Formação e contato](#formação-e-contato)
-
-## Do problema à solução
 
 ### Japonês no meu ritmo
 
@@ -52,9 +62,46 @@ Foi assim que criei meu próprio sistema para estudar japonês, uma CLI para lid
 
 ## Como eu trabalho
 
-1. **Observar:** descubro onde a tarefa trava, o que a pessoa precisa conferir e o que acontece se algo der errado.
-2. **Prototipar:** escolho a menor solução que resolve a parte repetitiva. Pode ser um comando, uma tela, um job ou uma API.
-3. **Validar no uso:** verifico se o caminho ficou mais curto e se dá para entender, corrigir e retomar quando falha.
+### Observar
+
+**Missão 01 · Encontrar o atrito.** Antes de escolher a tecnologia, quero saber em que momento uma tarefa fica mais lenta, repetitiva ou difícil de conferir.
+
+<details>
+<summary><strong>Abrir missão 01:</strong> “Quero estudar japonês, mas não sei o que revisar.”</summary>
+
+- **Pista:** errar uma partícula pede uma revisão diferente de esquecer a leitura de um kana.
+- **Minha jogada:** separar treinos e incluir feedback no momento da prática.
+- **Veja em uso:** [treino de partículas com feedback](https://isherlott.github.io/Sakura-Quiz/).
+
+</details>
+
+### Prototipar
+
+**Missão 02 · Criar a menor ferramenta útil.** Em vez de começar por uma plataforma inteira, começo pela parte que mais se repete.
+
+<details>
+<summary><strong>Abrir missão 02:</strong> “Todo projeto começa com as mesmas pastas.”</summary>
+
+- **Pista:** quando a estrutura vem de copiar outro projeto, os padrões se espalham em versões diferentes.
+- **Minha jogada:** colocar as convenções em templates e gerar o esqueleto por um comando.
+- **Veja o código:** [CLI em TypeScript para estruturar projetos C#](https://github.com/iSherlott/CLI-No-C_Sharp).
+
+</details>
+
+### Validar
+
+**Missão 03 · Conferir no uso.** Uma solução só ajuda se o resultado for claro e se alguém souber o que fazer quando ela falha.
+
+<details>
+<summary><strong>Abrir missão 03:</strong> “O job falhou. Como saber o que aconteceu?”</summary>
+
+- **Teste de aceitação:** consigo distinguir o job bem-sucedido do que falhou e entender onde investigar?
+- **Minha jogada:** tratar o trabalho em segundo plano como parte visível do fluxo, não como algo que roda no escuro.
+- **Veja um ponto de partida:** [exemplos de publicação, consumo e falhas em Go com Redis](https://github.com/iSherlott/bullMQ#readme).
+
+</details>
+
+**Próxima volta:** [observar de novo](#observar) o que ainda pode ficar mais simples.
 
 ## Habilidades em ação
 
@@ -116,6 +163,14 @@ A formação foi voltada a criar modelos do zero e aplicar IA a chatbots. Usar e
 **Da formação ao código:** [arquitetura .NET](https://github.com/iSherlott/Architecture) · [aplicação full stack](https://github.com/iSherlott/AnimeHub) · [prática de japonês](https://github.com/iSherlott/Sakura-Quiz)
 
 [Conversar no LinkedIn](https://www.linkedin.com/in/sherlott-silva/)
+
+## Currículo para IA
+
+[![Terminal do currículo: habilidades, tags e evidências](assets/profile-index.svg)](profile/README.md)
+
+[Dados em JSON](profile/profile.json) · [Metadados Schema.org em JSON-LD](profile/person.jsonld) · [Como ler os dados](profile/README.md)
+
+As informações separam **formação**, **prática em projetos públicos** e **exercícios didáticos**. Cada insight indica os projetos que dão contexto, sem transformar um curso em experiência de produção.
 
 <details>
 <summary><strong>English summary</strong></summary>
